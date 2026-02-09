@@ -1,0 +1,21 @@
+﻿  win_32platforme.cpp
+C:\Users\omarc\OneDrive\Bureau\pong\pong\renderer.cpp(44,9): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'win_32platforme.cpp')
+  
+C:\Users\omarc\OneDrive\Bureau\pong\pong\renderer.cpp(45,9): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'win_32platforme.cpp')
+  
+C:\Users\omarc\OneDrive\Bureau\pong\pong\renderer.cpp(46,9): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'win_32platforme.cpp')
+  
+C:\Users\omarc\OneDrive\Bureau\pong\pong\renderer.cpp(47,9): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'win_32platforme.cpp')
+  
+C:\Users\omarc\OneDrive\Bureau\pong\pong\renderer.cpp(76,19): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'win_32platforme.cpp')
+  
+C:\Users\omarc\OneDrive\Bureau\pong\pong\renderer.cpp(88,9): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'win_32platforme.cpp')
+  
+C:\Users\omarc\OneDrive\Bureau\pong\pong\win_32platforme.cpp(52,5): warning C4007: 'WinMain': must be '__stdcall'
+  pong.vcxproj -> C:\Users\omarc\OneDrive\Bureau\pong\Debug\pong.exe
